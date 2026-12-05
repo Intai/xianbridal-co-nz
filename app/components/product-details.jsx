@@ -376,6 +376,7 @@ const ProductDetails = ({
       </Details>
       <Anchors>
         <Anchor
+          historyBack
           href={backUrl || `/${product.category}`}
           icon="back"
         />

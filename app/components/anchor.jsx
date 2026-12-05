@@ -6,7 +6,7 @@ import {
   businessCardFullWidth,
   businessCardFullHeight,
 } from './dimension'
-import { getStaticUrl } from '../utils/common-util'
+import { canUseDOM, getStaticUrl } from '../utils/common-util'
 
 const maxWidth = ({ maxWidth }) => maxWidth && `
   max-width: ${maxWidth}px;
@@ -69,7 +69,17 @@ const Text = styled.span`
   }
 `
 
-const pushLocation = (href) => (e) => {
+// history v5 stamps each entry with idx, starting at 0 on the landing page,
+// so idx > 0 means the previous entry belongs to this app.
+const hasPreviousInApp = () => canUseDOM()
+  && (window.history.state?.idx ?? 0) > 0
+
+const pushLocation = (href, historyBack) => (e) => {
+  if (historyBack && hasPreviousInApp()) {
+    e.preventDefault()
+    window.history.back()
+    return
+  }
   if (/^\//.test(href)) {
     e.preventDefault()
     return LocationAction.push(href)
@@ -93,9 +103,9 @@ const renderText = ({ children, itemProp, text }) => (
 )
 
 const Anchor = (props) => {
-  const { href, target, className, maxWidth, onMouseUp } = props
+  const { href, historyBack, target, className, maxWidth, onMouseUp } = props
   const { bindToDispatch } = useBdux(props)
-  const handleClick = useMemo(() => bindToDispatch(pushLocation(href)), [href, bindToDispatch])
+  const handleClick = useMemo(() => bindToDispatch(pushLocation(href, historyBack)), [href, historyBack, bindToDispatch])
 
   return (
     <AnchorContainer
