@@ -66,8 +66,8 @@ export default [{
 },{
   id: 'L4149',
   category: 'gowns',
-  description: 'Ivory size 22',
-  overlay: '',
+  description: 'Out of stock',
+  overlay: 'Sold',
   price: 1890,
   value: 0,
   images: {
@@ -90,7 +90,7 @@ export default [{
 },{
   id: 'AG330',
   category: 'gowns',
-  description: 'Ivory sizes 10, 20 and 22',
+  description: 'Ivory sizes 10 and 22',
   overlay: '',
   price: 1890,
   value: 0,
@@ -747,10 +747,10 @@ export default [{
 },{
   id: 'F009',
   category: 'sales',
-  description: 'Ivory and White sizes 8 to 20',
-  overlay: '$580',
-  price: 580,
-  value: 680,
+  description: 'Ivory and White sizes 8 to 22',
+  overlay: '',
+  price: 780,
+  value: 0,
   images: {
     0: [[200,350],[500,875],[768,1344]],
     1: [[200,350],[500,875],[768,1344]],
@@ -797,7 +797,7 @@ export default [{
 },{
   id: '8087',
   category: 'sales',
-  description: 'Sizes 6 to 18',
+  description: 'Sizes 6 to 18, Ivory size 22, lace-up back ($980)',
   overlay: '$880',
   price: 880,
   value: 990,
@@ -1008,7 +1008,7 @@ export default [{
 },{
   id: 'X037T',
   category: 'gowns',
-  description: 'Sizes 8 and 12',
+  description: 'Sizes 8 and 16',
   overlay: '',
   price: 1290,
   value: 0,
@@ -1241,7 +1241,7 @@ export default [{
 },{
   id: '902T',
   category: 'sales',
-  description: 'Sizes 8 to 20',
+  description: 'Sizes 8 to 20, Ivory size 22, lace-up back ($990)',
   overlay: '$880',
   price: 880,
   value: 1290,
@@ -1365,7 +1365,7 @@ export default [{
 },{
   id: '304TA',
   category: 'sales',
-  description: 'Ivory size 14, White size 20',
+  description: 'Ivory size 14',
   overlay: '$1350',
   price: 1350,
   value: 1600,
@@ -1889,7 +1889,7 @@ export default [{
 },{
   id: '304T',
   category: 'sales',
-  description: 'White size 20, Ivory size 14',
+  description: 'Ivory size 14',
   overlay: '$1290',
   price: 1290,
   value: 1600,

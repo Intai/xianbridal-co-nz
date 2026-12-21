@@ -56,7 +56,7 @@ const Footer = () => (
       <Line>{'Sunday & Public Holidays Closed'}</Line>
       <Line>
         {/* {'Book an appointment for consultation'} */}
-        {'Closed from 29 Sep to 2 Oct, 10 Nov to 13 Nov'}
+        {'Closed from 24 Dec to 7 Jan'}
       </Line>
     </Section>
     <Section>
